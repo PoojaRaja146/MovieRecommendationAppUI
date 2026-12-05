@@ -1,7 +1,7 @@
-# Movie Catalogue Web App: Svelte Frontend
+# Movie Recommendation App: Svelte Frontend
 
-Single-page frontend for a movie catalogue. It lets users **list, search, add, update and delete movies,
-actors, directors, genres and users**, and browse movies by actor, director or genre.
+Single-page frontend for the movie recommendation app. It lets users **list, search, add, update and delete
+movies, actors, directors, genres and users**, and browse movies by actor, director or genre.
 
 It talks to the Spring Boot REST API in
 [MovieRecommendationAppBackend](https://github.com/PoojaRaja146/MovieRecommendationAppBackend).
@@ -58,6 +58,9 @@ my-svelte-project/src/
 ```
 
 ## Notes and possible improvements
+
+- The backend recommends similar movies (`GET /movies/{id}/recommendations`); showing these recommendations
+  on each movie's page is the next planned frontend feature.
 
 - The login page is a simple placeholder, not real authentication. A next step would be securing the app
   with OAuth2 / OpenID Connect (for example, Keycloak).
